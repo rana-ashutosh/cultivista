@@ -1,0 +1,18 @@
+[
+  {
+    "label": "Home",
+    "href": "/"
+  },
+  {
+    "label": "About",
+    "href": "/about"
+  },
+  {
+    "label": "Blogs",
+    "href": "/blogs"
+  },
+  {
+    "label": "Contact us",
+    "href": "/contact-us"
+  }
+]

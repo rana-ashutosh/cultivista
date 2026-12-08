@@ -1,0 +1,27 @@
+{
+  "eyebrow": "Trusted Real Estate Experts in Chandigarh & Punjab",
+  "title": "Find a Place You Will Love to Call Home",
+  "description": "Discover handpicked modern kothis, luxury apartments, and prime investment properties across Chandigarh, Mohali, Panchkula, and Punjab.",
+  "primaryCta": {
+    "label": "Learn About Us",
+    "href": "/about"
+  },
+  "secondaryCta": {
+    "label": "Contact Us",
+    "href": "/contact-us"
+  },
+  "stats": [
+    {
+      "value": "1,200+",
+      "label": "properties sold"
+    },
+    {
+      "value": "17+",
+      "label": "years in Punjab & Chandigarh"
+    },
+    {
+      "value": "4.9/5",
+      "label": "client rating"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 410" width="540" height="410">
+  <defs>
+    
+    <linearGradient id="goldGrad" x1="10%" y1="15%" x2="90%" y2="85%">
+      <stop offset="0%" stop-color="#E5C06B" />
+      <stop offset="50%" stop-color="#CCA148" />
+      <stop offset="100%" stop-color="#A67E2D" />
+    </linearGradient>
+
+    
+    <mask id="crownMask">
+      <rect width="540" height="410" fill="white" />
+      
+      <circle cx="205" cy="250" r="120" fill="black" />
+      
+      <polygon points="343,380 416,175 540,175 540,410 343,410" fill="black" />
+    </mask>
+  </defs>
+
+  <g fill="none" stroke="url(#goldGrad)" stroke-width="14">
+    
+    <path d="M 264.5 196.5 A 80 80 0 1 0 264.5 303.5" stroke-linecap="butt" />
+
+    
+    <path d="M 282.3 319.6
+         A 104 104 0 1 1 302.7 214.4
+         L 361.2 375
+         L 434 175
+         L 505 175" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10" />
+
+    
+    <g mask="url(#crownMask)" stroke-linejoin="bevel" stroke-linecap="butt">
+      
+      <polyline points="183.5,130 224,70 250,141" />
+      
+      <polyline points="206.5,130 249,67 278,147" />
+      
+      <polyline points="229.5,130 274,64 380,355" />
+      
+      <polyline points="252.5,130 299,61 395,325" />
+      
+      <polyline points="275.4,130 324,58 408,289" />
+    </g>
+  </g>
+</svg>

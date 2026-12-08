@@ -1,0 +1,26 @@
+{
+  "eyebrow": "SERVICES",
+  "title": "Everything from the first viewing to the keys",
+  "items": [
+    {
+      "icon": "home",
+      "title": "Buying",
+      "description": "We find kothis, flats, and plots in Chandigarh, Mohali, and Panchkula that match your needs and negotiate the best deal."
+    },
+    {
+      "icon": "tag",
+      "title": "Selling",
+      "description": "Professional photography, accurate market valuation, and targeted outreach to verified buyers across Punjab and NRI investors."
+    },
+    {
+      "icon": "key",
+      "title": "Renting",
+      "description": "Long-term residential and commercial rentals with verified tenants, clear lease agreements, and smooth handover reports."
+    },
+    {
+      "icon": "fileCheck",
+      "title": "Legal check",
+      "description": "Our legal team verifies GMADA, PUDA, and RERA approvals, ownership titles, and land registry records before you sign."
+    }
+  ]
+}
