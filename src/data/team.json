@@ -1,0 +1,95 @@
+{
+  "eyebrow": "FOUNDERS & LEADERSHIP TEAM",
+  "title": "Visionary Leadership Driving Every Development",
+  "subtitle": "Guided by seasoned entrepreneurs and operational leaders across the UAE, Chandigarh, Punjab, and Haryana, Cultivista is built on strategic foresight, disciplined execution, and long-term value creation.",
+  "ctaLabel": "Meet Our Full Team",
+  "ctaHref": "/about",
+  "members": [
+    {
+      "order": "01",
+      "name": "Captain Jugwinder Singh Brar",
+      "designation": "Managing Director (MD)",
+      "location": "UAE · Punjab & Haryana",
+      "image": "/Founders/Jugwinder singh brar.jpeg",
+      "bio": "Captain Jugwinder Singh Brar is a UAE-based businessman with extensive experience in the shipping industry and a distinguished background as a Merchant Navy Captain. As the mentor and visionary behind the company, he brings valuable expertise in real estate and strategic business development. Under his vision and guidance, the company is expanding its real estate operations across Punjab and Haryana, with a strong focus on growth, innovation, and long-term development."
+    },
+    {
+      "order": "02",
+      "name": "Jyotroop Singh",
+      "designation": "Director & Co-Founder",
+      "location": "Chandigarh · Punjab & Haryana",
+      "image": "/Founders/Jyotroop Singh.jpeg",
+      "bio": "Jyotroop Singh is a Chandigarh-based businessman actively involved in multiple family-owned businesses across diverse sectors, including healthcare, real estate, IT, and hospitality. As the Co-Founder and Director of the company, he brings valuable business insights and a forward-looking approach to strategic growth. Under his vision and leadership, the company is planning to establish multiple projects across Punjab and Haryana, with a focus on expanding its presence and creating new business opportunities."
+    },
+    {
+      "order": "03",
+      "name": "Shahmir Singh Brar",
+      "designation": "Director",
+      "location": "UAE · Punjab & Haryana",
+      "image": "/Founders/Shahmir Singh brar.jpeg",
+      "bio": "Shahmir Singh Brar is a UAE-based businessman actively involved in his family’s shipping business in the UAE. As an integral member of the company’s leadership team, he brings valuable business experience and insights. He plays an important role in supporting the company’s strategic growth and expansion across various cities in Punjab and Haryana."
+    },
+    {
+      "order": "04",
+      "name": "Ekamdeep Singh",
+      "designation": "Executive Director",
+      "location": "Operations & Field Execution",
+      "image": "/Founders/Ekamdeep singh.jpeg",
+      "bio": "Ekamdeep Singh is an integral member of the company’s leadership team, actively contributing to documentation, administrative processes, and on-field operations. He plays an important role in overseeing and managing the company’s field activities while ensuring smooth operational execution. With a strong willingness to learn and grow, he continuously gains valuable business insights and strategic knowledge from senior leadership. Through his dedication and consistent efforts, he aims to contribute to the company’s continued growth and success."
+    },
+    {
+      "order": "05",
+      "name": "Dr. Jaspreet Singh Bath",
+      "designation": "Chief Executive Officer (CEO)",
+      "location": "Chandigarh",
+      "image": "/Founders/Dr Jaspreet Singh Bath.jpeg",
+      "bio": "Dr. Jaspreet Singh Bath is a renowned dentist based in Chandigarh, with an established career in the healthcare sector. Alongside his medical expertise, he possesses valuable knowledge and insights into the real estate industry. As the Chief Executive Officer (CEO) of the company, he provides strategic guidance and leadership, contributing to the company's business development, growth, and expansion. His experience across different professional fields brings valuable direction to the company's vision and long-term objectives."
+    }
+  ],
+  "team": {
+    "eyebrow": "OUR TEAM",
+    "title": "The Operations & Management Team",
+    "subtitle": "Dedicated professionals overseeing finance, administration, on-field execution, security, and day-to-day operations across our developments.",
+    "members": [
+      {
+        "order": "01",
+        "name": "Rahul Thakur",
+        "designation": "Chief Financial Officer (CFO) & Head of Accounts",
+        "image": "/Team/Rahul Thakur.jpeg",
+        "bio": "Rahul Thakur holds an MBA in Finance & Marketing and oversees the company’s financial management and accounting operations. He brings expertise in GST, TDS, bank reconciliation, financial reporting, and regulatory compliance."
+      },
+      {
+        "order": "02",
+        "name": "Sanjeev Kumar",
+        "designation": "General Manager",
+        "image": "/Team/Sanjeev kumar.jpeg",
+        "bio": "A retired Indian Army veteran with over 29 years of service, Sanjeev Kumar brings extensive experience in administration, security, operational management, and team leadership."
+      },
+      {
+        "order": "03",
+        "name": "Karan Verma",
+        "designation": "Housekeeping",
+        "image": "/Team/Karan verma.jpeg"
+      },
+      {
+        "order": "04",
+        "name": "Varinder Singh",
+        "designation": "Personal Security & On-Field Manager",
+        "image": "/Team/Varinder Singh.jpeg"
+      },
+      {
+        "order": "05",
+        "name": "Amanveer Singh",
+        "designation": "Personal Security Officer (PSO) & Head of Security",
+        "image": null
+      },
+      {
+        "order": "06",
+        "name": "Jagtaar Singh",
+        "designation": "Head of Security",
+        "image": "/Team/Jagtaar singh.jpeg",
+        "imagePosition": "50% 35%"
+      }
+    ]
+  }
+}

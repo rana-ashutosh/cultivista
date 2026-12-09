@@ -1,0 +1,57 @@
+{
+  "eyebrow": "PROJECTS & VISION",
+  "title": "Expanding Across Real Estate, Healthcare, Hospitality & IT",
+  "subtitle": "From well-planned residential and commercial colonies to healthcare education, senior living, hospitality, and corporate infrastructure across Punjab and Haryana.",
+  "ctaLabel": "Explore All Projects",
+  "ctaHref": "/projects",
+  "items": [
+    {
+      "number": "01",
+      "icon": "building",
+      "title": "Real Estate Development",
+      "location": "Punjab & Haryana",
+      "status": "Active",
+      "description": "We are engaged in real estate development and colonization, focusing on creating well-planned residential and commercial projects."
+    },
+    {
+      "number": "02",
+      "icon": "graduationCap",
+      "title": "Nursing College",
+      "location": "Nurpur Bedi, Punjab",
+      "status": "Planned",
+      "description": "We are planning to establish a nursing college in Nurpur Bedi, Punjab, with a vision to contribute to healthcare education."
+    },
+    {
+      "number": "03",
+      "icon": "heartPulse",
+      "title": "Wellness Centre & Senior Citizen Living",
+      "location": "Kakoot Majri",
+      "status": "Planned",
+      "description": "We envision developing a wellness centre alongside dedicated facilities for senior citizens, promoting comfortable and quality living."
+    },
+    {
+      "number": "04",
+      "icon": "palmtree",
+      "title": "Resort",
+      "location": "Hoshiarpur",
+      "status": "Planned",
+      "description": "We are planning to develop a resort in Hoshiarpur, offering a destination focused on hospitality, relaxation, and leisure."
+    },
+    {
+      "number": "05",
+      "icon": "landmark",
+      "title": "IT Building & Corporate Office",
+      "location": "Mohali",
+      "status": "Planned",
+      "description": "We plan to develop an IT building in Mohali and relocate our corporate office to the city as part of our business expansion."
+    },
+    {
+      "number": "06",
+      "icon": "trees",
+      "title": "Farmhouse Project",
+      "location": "Bardar",
+      "status": "Planned",
+      "description": "We are planning a farmhouse project in Bardar, envisioned around peaceful surroundings and a premium lifestyle experience."
+    }
+  ]
+}

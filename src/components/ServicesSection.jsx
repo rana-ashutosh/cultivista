@@ -1,6 +1,9 @@
-import { FileCheck2, Home, KeyRound, Tag } from "lucide-react";
+import { Building2, Compass, FileCheck2, Home, KeyRound, Layers, Tag } from "lucide-react";
 
 const iconMap = {
+  building: Building2,
+  compass: Compass,
+  layers: Layers,
   home: Home,
   tag: Tag,
   key: KeyRound,

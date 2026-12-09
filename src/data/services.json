@@ -1,26 +1,26 @@
 {
-  "eyebrow": "SERVICES",
-  "title": "Everything from the first viewing to the keys",
+  "eyebrow": "WHAT WE DEVELOP",
+  "title": "End-to-end development from land acquisition to handover",
   "items": [
     {
-      "icon": "home",
-      "title": "Buying",
-      "description": "We find kothis, flats, and plots in Chandigarh, Mohali, and Panchkula that match your needs and negotiate the best deal."
+      "icon": "building",
+      "title": "Residential Townships",
+      "description": "Thoughtfully master-planned gated communities, independent floors, and modern residences engineered for long-term livability across Tricity."
     },
     {
-      "icon": "tag",
-      "title": "Selling",
-      "description": "Professional photography, accurate market valuation, and targeted outreach to verified buyers across Punjab and NRI investors."
+      "icon": "layers",
+      "title": "Commercial Hubs",
+      "description": "High-street retail, Grade-A office spaces, and mixed-use developments designed in high-growth corridors of Mohali, Chandigarh, and Punjab."
     },
     {
-      "icon": "key",
-      "title": "Renting",
-      "description": "Long-term residential and commercial rentals with verified tenants, clear lease agreements, and smooth handover reports."
+      "icon": "compass",
+      "title": "Land & Master Planning",
+      "description": "Strategic land acquisition, architectural master planning, and sustainable infrastructure design tailored to regional urban growth."
     },
     {
       "icon": "fileCheck",
-      "title": "Legal check",
-      "description": "Our legal team verifies GMADA, PUDA, and RERA approvals, ownership titles, and land registry records before you sign."
+      "title": "Approvals & Compliance",
+      "description": "Full regulatory execution across RERA, GMADA, PUDA, and environmental clearances—ensuring every project is 100% compliant from day one."
     }
   ]
 }

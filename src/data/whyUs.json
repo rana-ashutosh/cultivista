@@ -1,38 +1,38 @@
 {
   "eyebrow": "WHY CULTIVISTA",
-  "title": "Property Advisory Built on Clarity, Not Commissions",
-  "description": "Most agencies focus on closing fast. We focus on protecting your capital, verifying every legal detail, and matching you with addresses across Chandigarh and Punjab that hold long-term value.",
+  "title": "Development Built on Engineering, Not Hype",
+  "description": "We don't just market blueprints—we acquire land, secure every statutory approval, and build enduring residential and commercial landmarks across Chandigarh and Punjab.",
   "highlight": {
-    "badge": "Tricity Standard",
-    "heading": "100% RERA & GMADA / PUDA Vetted Shortlists",
-    "text": "Every residential and commercial option we present passes our internal legal, builder-track-record, and fair-pricing check.",
-    "ctaLabel": "Book a Free Consultation",
+    "badge": "Developer Standard",
+    "heading": "100% RERA, GMADA & PUDA Approved Developments",
+    "text": "Every Cultivista project breaks ground only after complete statutory clearances, transparent structural specifications, and funded construction schedules.",
+    "ctaLabel": "Connect With Our Team",
     "ctaHref": "/contact-us"
   },
   "reasons": [
     {
       "number": "01",
       "icon": "users",
-      "title": "Advisory Over Sales Rush",
-      "description": "We work as your dedicated property consultant—aligning recommendations with your goals and timeline instead of pushing high-commission inventory."
+      "title": "In-House Execution & Accountability",
+      "description": "From master planning to site engineering and finishing, our dedicated development team oversees every milestone without outsourcing accountability."
     },
     {
       "number": "02",
       "icon": "shieldCheck",
-      "title": "Verified Before You Visit",
-      "description": "Our team screens developer credibility, clear land titles, and approved layout plans so you never waste time on risky or unapproved projects."
+      "title": "Clear Titles & Statutory Rigor",
+      "description": "Every parcel undergoes exhaustive legal due diligence and carries verified RERA, GMADA, or PUDA approvals before development begins."
     },
     {
       "number": "03",
       "icon": "mapPin",
-      "title": "Deep Tricity Micro-Market Data",
-      "description": "From established Chandigarh sectors to Mohali, New Chandigarh, and Panchkula growth corridors, we back every suggestion with real price trends."
+      "title": "Prime Tricity Growth Corridors",
+      "description": "We strategically develop in high-infrastructure zones across Chandigarh, Mohali, New Chandigarh, and Panchkula built for lasting appreciation."
     },
     {
       "number": "04",
       "icon": "globe",
-      "title": "Seamless NRI & Investor Support",
-      "description": "Live video site tours, transparent cost sheets, and guided registry & documentation support tailored for overseas families and investors."
+      "title": "Sustainable Urban Design",
+      "description": "Rainwater harvesting, energy-efficient facades, wide internal roads, and landscaped greens are engineered into every project from the ground up."
     }
   ]
 }

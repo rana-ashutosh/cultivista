@@ -1,50 +1,50 @@
 {
   "eyebrow": "THE CULTIVISTA WAY",
-  "title": "A Clear Path to Your Next Address",
-  "subtitle": "Buying or investing in Chandigarh and Punjab shouldn't feel like guesswork. Follow our structured, zero-pressure four-stage roadmap from first conversation to possession.",
+  "title": "How Every Development Takes Shape",
+  "subtitle": "Great developments aren't rushed. Every Cultivista project follows a disciplined four-stage engineering, regulatory, and delivery lifecycle from raw land to thriving community.",
   "steps": [
     {
       "number": "01",
       "icon": "compass",
-      "title": "Discovery & Goals",
-      "summary": "We start by listening—understanding your lifestyle, timeline, and long-term vision before showing a single listing.",
+      "title": "Land Acquisition & Feasibility",
+      "summary": "We evaluate growth corridors, soil and infrastructure readiness, and urban connectivity across Chandigarh and Punjab before acquiring any parcel.",
       "highlights": [
-        "Requirement & lifestyle brief",
-        "Tricity micro-market mapping",
-        "Clear budget & financing roadmap"
+        "Micro-market growth analysis",
+        "Clear title & zoning audit",
+        "Infrastructure feasibility study"
       ]
     },
     {
       "number": "02",
       "icon": "mapPin",
-      "title": "Curated Shortlist & Tours",
-      "summary": "No endless irrelevant listings. We handpick vetted kothis, flats, and plots across Chandigarh, Mohali, and Panchkula for private tours.",
+      "title": "Master Planning & Architecture",
+      "summary": "Our architects and urban planners craft low-density layouts, green open spaces, and climate-responsive structures built for modern living.",
       "highlights": [
-        "Pre-screened property dossier",
-        "Guided private site visits",
-        "Honest pros-and-cons comparison"
+        "Sustainable site master plan",
+        "Structural & MEP engineering",
+        "Landscape & amenity design"
       ]
     },
     {
       "number": "03",
       "icon": "shieldCheck",
-      "title": "Legal & Valuation Audit",
-      "summary": "Every shortlisted property undergoes strict RERA, GMADA, and PUDA verification alongside real transaction price benchmarking.",
+      "title": "Regulatory & Quality Execution",
+      "summary": "Before groundbreaking, every project secures full RERA, GMADA, and PUDA approvals, followed by multi-stage structural quality audits during construction.",
       "highlights": [
-        "Title & approval due diligence",
-        "Fair-value price benchmark",
-        "Zero-hidden-cost breakdown"
+        "RERA, GMADA & PUDA clearances",
+        "Certified material & structural QA",
+        "Milestone-tracked construction"
       ]
     },
     {
       "number": "04",
       "icon": "keyRound",
-      "title": "Negotiation & Handover",
-      "summary": "From structured price negotiation to registry paperwork and final inspection, we stay beside you until the keys are in your hand.",
+      "title": "Timely Delivery & Stewardship",
+      "summary": "We complete occupancy certifications, utility commissioning, and facility handover—and stay committed to long-term community upkeep.",
       "highlights": [
-        "Data-backed price negotiation",
-        "Registry & loan coordination",
-        "Seamless keys handover"
+        "Completion & OC certification",
+        "Commissioned utilities & roads",
+        "Long-term facility stewardship"
       ]
     }
   ]

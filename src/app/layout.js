@@ -1,4 +1,5 @@
 import localFont from "next/font/local";
+import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import "./globals.css";
 
@@ -10,8 +11,9 @@ const onest = localFont({
 });
 
 export const metadata = {
-  title: "Real Estate",
-  description: "Real Estate web application",
+  title: "Cultivista | Real Estate Developers",
+  description:
+    "Master-planned residential townships, luxury residences, and commercial developments across Chandigarh, Mohali, Panchkula, and Punjab.",
 };
 
 export default function RootLayout({ children }) {
@@ -23,6 +25,7 @@ export default function RootLayout({ children }) {
       <body className="min-h-full flex flex-col font-sans">
         <Navbar />
         {children}
+        <Footer />
       </body>
     </html>
   );
