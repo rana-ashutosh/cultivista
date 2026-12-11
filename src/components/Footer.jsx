@@ -106,6 +106,12 @@ export default function Footer() {
         {/* Bottom Copyright Bar */}
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 text-xs text-neutral-500 sm:flex-row">
           <p>&copy; 2026 Cultivista. All rights reserved.</p>
+          <p>
+            Designed &amp; Developed by{" "}
+            <span className="font-medium text-neutral-300">
+              {footerData.createdBy}
+            </span>
+          </p>
           <p>Real Estate Developers · Chandigarh, Punjab &amp; Haryana</p>
         </div>
       </div>
