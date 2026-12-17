@@ -9,19 +9,5 @@
   "secondaryCta": {
     "label": "Partner With Us",
     "href": "/contact-us"
-  },
-  "stats": [
-    {
-      "value": "18+",
-      "label": "projects delivered"
-    },
-    {
-      "value": "17+",
-      "label": "years of development"
-    },
-    {
-      "value": "4.2M+",
-      "label": "sq. ft. developed"
-    }
-  ]
+  }
 }
