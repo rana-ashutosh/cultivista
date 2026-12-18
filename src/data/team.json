@@ -44,6 +44,22 @@
       "location": "Chandigarh",
       "image": "/Founders/Dr Jaspreet Singh Bath.png",
       "bio": "Dr. Jaspreet Singh Bath is a renowned dentist based in Chandigarh, with an established career in the healthcare sector. Alongside his medical expertise, he possesses valuable knowledge and insights into the real estate industry. As the Chief Executive Officer (CEO) of the company, he provides strategic guidance and leadership, contributing to the company's business development, growth, and expansion. His experience across different professional fields brings valuable direction to the company's vision and long-term objectives."
+    },
+    {
+      "order": "06",
+      "name": "Sanchit Gupta",
+      "designation": "President & Head of Construction",
+      "location": "Construction & Project Delivery",
+      "image": "/Founders/Sanchit Gupta.jpg",
+      "bio": "Sanchit Gupta serves as the President and Head of Construction at the company. Coming from a family business background in the construction industry, he brings over 15 years of experience and expertise in construction management and development. He leads and oversees all construction-related activities and future projects of the company, ensuring effective planning, execution, and supervision. His industry knowledge and hands-on experience contribute to maintaining construction quality, operational efficiency, and timely project delivery."
+    },
+    {
+      "order": "07",
+      "name": "Harjeet Singh Dhiman",
+      "designation": "Vice President",
+      "location": "Documentation & Field Operations",
+      "image": "/Founders/Harjeet Singh Dhiman.jpeg",
+      "bio": "Harjeet Singh Dhiman serves as the Vice President of the company. He is responsible for overseeing documentation and ensuring the smooth completion of property registration processes for properties acquired by the company. He also manages on-field operations, supervises day-to-day activities, and monitors the progress of ongoing work to ensure operational efficiency and smooth business functioning."
     }
   ],
   "team": {
@@ -67,24 +83,40 @@
       },
       {
         "order": "03",
+        "name": "Vishwas Chand",
+        "designation": "Assistant Manager",
+        "image": "/Team/Vishwas chand.jpg",
+        "imagePosition": "50% 45%",
+        "bio": "Vishwas Chand serves as the Assistant Manager at the company. He is an experienced real estate professional with over 35 years of experience in land acquisition and brokerage. He plays an important role in identifying and sourcing suitable land opportunities for the company, coordinating land acquisition processes, and facilitating property registration. His extensive industry experience and strong understanding of the real estate sector contribute to the company's land acquisition activities and overall growth."
+      },
+      {
+        "order": "04",
+        "name": "Parminder Singh",
+        "designation": "Sarpanch, Manakpur Sharif · Land Operations",
+        "image": "/Team/Parminder singh.jpg",
+        "imagePosition": "45% 45%",
+        "bio": "Parminder Singh is the Sarpanch of Manakpur Sharif village and an important member of the company's team. With over 20 years of experience in the real estate sector, he brings valuable local knowledge and expertise in land-related matters. He plays a key role in facilitating land possession, addressing and resolving land-related disputes, and coordinating with local stakeholders to ensure smooth land acquisition processes. His extensive experience and understanding of local affairs make him a valuable contributor to the company's operations."
+      },
+      {
+        "order": "05",
         "name": "Karan Verma",
         "designation": "Housekeeping",
         "image": "/Team/Karan verma.jpeg"
       },
       {
-        "order": "04",
+        "order": "06",
         "name": "Varinder Singh",
         "designation": "Personal Security & On-Field Manager",
         "image": "/Team/Varinder Singh.jpeg"
       },
       {
-        "order": "05",
+        "order": "07",
         "name": "Amanveer Singh",
         "designation": "Personal Security Officer (PSO) & Head of Security",
         "image": "/Team/Amanveer.jpg"
       },
       {
-        "order": "06",
+        "order": "08",
         "name": "Jagtaar Singh",
         "designation": "Head of Security",
         "image": "/Team/Jagtaar singh.jpeg",
